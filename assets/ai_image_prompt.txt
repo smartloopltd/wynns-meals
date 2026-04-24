@@ -1,0 +1,31 @@
+Photorealistic product shot — "Classic Nigerian Classics" sampler
+
+Compose a high-resolution, photo-realistic studio product shot featuring four Nigerian dishes artfully arranged on a clean white matte background with scattered fresh green herbs (basil, scent leaf). Soft, directional top-down lighting with warm highlights (like image_4.png) to create gentle reflections and saturated, deep colors.
+
+Dishes & placement:
+- Center (primary): Egusi Soup (Lumps-style) in an earthy grey ceramic bowl. Show rich orange-yellow egusi lumps with visible chunks of assorted goat meat and tripe. Garnish with thinly sliced bitter leaf and a faint dusting of ground ogiri okpei. Beside the bowl, a neatly rolled scoop of pounded yam (smooth, tightly rolled, slightly glossy surface) on a small cream plate.
+- Side 1 (left): Jollof Rice in a medium bowl — vibrant orange-red grains, slightly glossy and smoky. Top with a perfectly golden-fried hard chicken thigh (crispy skin), and a single bay leaf resting on the rice.
+- Side 2 (right): Ofe Nsala (white soup) in a small bowl — creamy white broth with visible pieces of stockfish and cocoyam/thickener texture.
+- Side 3 (rear-right): Small traditional ceramic pot of Banga soup — rich deep red palm-oil base visible; garnish with a couple of dried beletete leaves.
+
+Tableware & styling:
+- Bowls/pots are ceramic, earthy greys and deep creams, varying sizes and shapes for an artisanal look.
+- Place subtle fresh green herb sprigs around the plates; a light scattering of palm oil droplets near the Banga pot for realism.
+- Minimal props: small spoon near the pounded yam, a clean linen napkin folded off to one side.
+
+Text & overlays (composed in post-production):
+- Header above composition: "Your Local Favorites, Reimagined. Order now for authentic taste." Use a dark serif font, high contrast, centered, slightly letter-spaced.
+<!-- Pricing sticker suggestion removed to avoid displaying prices in UI -->
+- Bottom centered CTA: white rounded button with charcoal text: "SAMPLE THE FULL MENU" (use a clean sans-serif for CTA and sticker text).
+
+Camera & rendering parameters:
+- Ultra-high resolution (minimum 3k, prefer 4k), shallow-medium depth of field but all food elements readable (slight bokeh to background only).
+- Top-down to 15-degree tilt (slightly angled overhead) to show depth of bowls and chicken thigh texture.
+- Realistic food textures, natural moisture, and accurate specular highlights on oils and sauces.
+- Color grading: warm, slightly saturated to emphasize reds/oranges; maintain neutral whites for background.
+
+Negative prompts / avoid:
+- No people, no faces, no logos, no texturing that looks oversharp or CG/artificial plastic sheen.
+- Avoid cluttered props or busy backgrounds; keep background matte white and minimal.
+
+Use this prompt with high-quality photorealistic image models (e.g., Stable Diffusion XL, Midjourney v6, DALL·E 3, or a professional image renderer). Prefer model settings: high CFG/quality, denoising low, steps 40-80, seed optional for reproducibility. Output a PNG at 3840x2160 or larger.
