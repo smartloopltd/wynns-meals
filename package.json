@@ -1,5 +1,5 @@
 {
-  "name": "saotin-food-factory",
+  "name": "Winnys Meals",
   "version": "0.1.1",
   "private": true,
   "scripts": {
@@ -7,7 +7,7 @@
     "build": "vite build",
     "preview": "vite preview"
   },
-  "homepage": "https://smartloopenterprise-debug.github.io/saotin-food-factory/",
+  "homepage": "https://smartloopenterprise-debug.github.io/Winnys Meals/",
   "dependencies": {
     "framer-motion": "^10.12.6",
     "react": "^18.2.0",

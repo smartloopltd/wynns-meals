@@ -93,8 +93,8 @@ export default function Hero({ onOrderClick }){
           >{slides[index].sub}</motion.p>
 
           <div className="mt-8 flex justify-center gap-3">
-            <a href="#menu" className="inline-block bg-white text-charcoal font-semibold px-6 py-3 rounded shadow">VIEW OUR MENU</a>
-            <button type="button" onClick={onOrderClick} className="inline-block bg-accent text-white font-semibold px-6 py-3 rounded shadow">ORDER NOW</button>
+            <a href="#services" className="inline-block bg-white text-charcoal font-semibold px-6 py-3 rounded shadow transition-transform duration-300 hover:scale-105">VIEW OUR MENU</a>
+            <button type="button" onClick={onOrderClick} className="inline-block bg-accent text-white font-semibold px-6 py-3 rounded shadow transition-transform duration-300 hover:scale-105">ORDER NOW</button>
           </div>
         </div>
       </div>

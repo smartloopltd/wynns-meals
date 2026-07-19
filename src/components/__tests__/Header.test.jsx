@@ -10,5 +10,5 @@
 // import Header from '../Header'
 // test('renders site name', () => {
 //   render(<Header onOrderClick={() => {}} />)
-//   expect(screen.getByText(/Saotin Food Factory/i)).toBeInTheDocument()
+//   expect(screen.getByText(/Winnys Meals/i)).toBeInTheDocument()
 // })

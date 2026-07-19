@@ -148,24 +148,28 @@ export default function Header({ onOrderClick }){
       <header className="sticky top-0 z-40">
         <nav className="glass-nav border-b border-white/6 py-3 header-nav">
           <div className="flex items-center gap-3 flex-nowrap brand-left">
-            <div className="w-10 h-10 bg-gray-300/40 rounded flex items-center justify-center text-accent font-bold">SF</div>
-            <div className="flex items-center">
-              <span className="site-name font-semibold uppercase tracking-wide text-accent whitespace-nowrap">Saotin Food Factory</span>
-            </div>
+            <a href="#" className="flex items-center gap-3 focus:outline-none focus:ring-2 focus:ring-accent/40 rounded">
+              <div className="w-10 h-10 bg-gray-300/40 rounded flex items-center justify-center text-accent font-bold">WM</div>
+              <div className="flex items-center">
+                <span className="site-name font-semibold tracking-wide text-accent whitespace-nowrap">Winnys Meals</span>
+              </div>
+            </a>
           </div>
 
           <div className="flex items-center text-white">
             <div className="header-links">
+              <a href="#" className="text-sm font-medium text-accent hover:underline">Home</a>
               <a href="#services" className="text-sm font-medium text-accent hover:underline">Services</a>
               <a href="#about" className="text-sm font-medium text-accent hover:underline">About</a>
+              <a href="#contact" className="text-sm font-medium text-accent hover:underline">Contact</a>
             </div>
 
             <div className="header-actions">
-              <button type="button" aria-label="search" onClick={() => setSearchOpen(s => !s)} className="icon-btn p-2 sm:p-3 rounded bg-white/8 text-accent hover:bg-white/12 shadow-sm">
+              <button type="button" aria-label="search" onClick={() => setSearchOpen(s => !s)} className="icon-btn p-2 sm:p-3 rounded bg-white/8 text-accent hover:bg-white/12 shadow-sm transition-transform duration-300 hover:scale-105">
                 <svg className="icon-svg text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z"/></svg>
               </button>
 
-              <button type="button" aria-label="cart" onClick={onOrderClick} className="icon-btn p-2 sm:p-3 rounded bg-white/8 text-accent hover:bg-white/12 shadow-sm">
+              <button type="button" aria-label="cart" onClick={onOrderClick} className="icon-btn p-2 sm:p-3 rounded bg-white/8 text-accent hover:bg-white/12 shadow-sm transition-transform duration-300 hover:scale-105">
                 <svg className="icon-svg text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3 3h2l.4 2M7 13h10l4-8H5.4"/></svg>
               </button>
 
@@ -255,8 +259,10 @@ export default function Header({ onOrderClick }){
             </div>
 
             <div className="p-4 space-y-3">
+              <a href="#" onClick={() => setMobileOpen(false)} className="block text-charcoal font-medium">Home</a>
               <a href="#services" onClick={() => setMobileOpen(false)} className="block text-charcoal font-medium">Services</a>
               <a href="#about" onClick={() => setMobileOpen(false)} className="block text-charcoal font-medium">About</a>
+              <a href="#contact" onClick={() => setMobileOpen(false)} className="block text-charcoal font-medium">Contact</a>
             </div>
           </aside>
         </>,

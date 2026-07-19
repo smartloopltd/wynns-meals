@@ -29,7 +29,7 @@ export default function Invoice({ order, onConfirm }){
     <div className="max-w-2xl mx-auto bg-white border rounded shadow p-6 text-sm text-gray-800">
       <header className="flex items-start justify-between mb-6">
         <div>
-          <h2 className="text-xl font-bold text-accent">Saotin Food Factory</h2>
+          <h2 className="text-xl font-bold text-accent">Winnys Meals</h2>
           <div className="text-xs text-gray-600">New Order / Invoice</div>
         </div>
         <div className="text-right text-xs text-gray-600">

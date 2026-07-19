@@ -15,6 +15,11 @@ import About from './components/About'
 import AboutPage from './pages/AboutPage'
 import ServicesPage from './pages/ServicesPage'
 import InvoicePage from './pages/InvoicePage'
+import ContactPage from './pages/ContactPage'
+import FaqsPage from './pages/FaqsPage'
+import TermsPage from './pages/TermsPage'
+import PrivacyPage from './pages/PrivacyPage'
+import PartnerPage from './pages/PartnerPage'
 import DeliveryExperience from './components/DeliveryExperience'
 import Testimonials from './components/Testimonials'
 import FloatingWhatsApp from './components/FloatingWhatsApp'
@@ -28,6 +33,8 @@ export default function App(){
   const [route, setRoute] = useState(window.location.hash || '#')
   const [orderOpen, setOrderOpen] = useState(false)
   const [selectedPlate, setSelectedPlate] = useState(null)
+
+  const isServiceRoute = route.startsWith('#service-')
 
   const openOrder = (plate) => { setSelectedPlate(plate || null); setOrderOpen(true) }
   const closeOrder = () => { setOrderOpen(false); setSelectedPlate(null) }
@@ -62,11 +69,11 @@ export default function App(){
     )
   }
 
-  if (route === '#services'){
+  if (route === '#services' || isServiceRoute){
     return (
       <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
         <Header onOrderClick={openOrder} />
-        <ServicesPage />
+        <ServicesPage activeServiceHash={isServiceRoute ? route : undefined} />
         <Footer />
         <FloatingWhatsApp />
         <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
@@ -79,6 +86,66 @@ export default function App(){
       <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
         <Header onOrderClick={openOrder} />
         <InvoicePage />
+        <Footer />
+        <FloatingWhatsApp />
+        <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
+      </div>
+    )
+  }
+
+  if (route === '#contact'){
+    return (
+      <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
+        <Header onOrderClick={openOrder} />
+        <ContactPage />
+        <Footer />
+        <FloatingWhatsApp />
+        <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
+      </div>
+    )
+  }
+
+  if (route === '#faqs'){
+    return (
+      <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
+        <Header onOrderClick={openOrder} />
+        <FaqsPage />
+        <Footer />
+        <FloatingWhatsApp />
+        <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
+      </div>
+    )
+  }
+
+  if (route === '#terms'){
+    return (
+      <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
+        <Header onOrderClick={openOrder} />
+        <TermsPage />
+        <Footer />
+        <FloatingWhatsApp />
+        <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
+      </div>
+    )
+  }
+
+  if (route === '#privacy'){
+    return (
+      <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
+        <Header onOrderClick={openOrder} />
+        <PrivacyPage />
+        <Footer />
+        <FloatingWhatsApp />
+        <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />
+      </div>
+    )
+  }
+
+  if (route === '#partner'){
+    return (
+      <div className="min-h-screen flex flex-col font-sans text-charcoal bg-white">
+        <Header onOrderClick={openOrder} />
+        <PartnerPage />
         <Footer />
         <FloatingWhatsApp />
         <OrderModal open={orderOpen} onClose={closeOrder} onPlaceOrder={handlePlaceOrder} initialPlate={selectedPlate} />

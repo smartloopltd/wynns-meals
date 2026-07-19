@@ -25,12 +25,12 @@ export const services = [
   {
     title: 'Bulk Soup Hub',
     img: bulkImg,
-    copy: 'Premium 5-liter and 10-liter soup and stew bowls for busy families and professionals. Authentic flavors, perfectly portioned and ready for your freezer.'
+    copy: 'Premium 5 liter and 10 liter soup and stew bowls for busy families and professionals. Authentic flavors, perfectly portioned and ready for your freezer.'
   },
   {
     title: 'Private Chef Services',
     img: chefImg,
-    copy: 'Personalized, high-end dining experiences delivered in the comfort of your private residence. Professional culinary mastery tailored to your specific taste.'
+    copy: 'Personalized, high end dining experiences delivered in the comfort of your private residence. Professional culinary mastery tailored to your specific taste.'
   },
   {
     title: 'Kitchen Consulting',
@@ -39,19 +39,26 @@ export const services = [
   }
 ]
 
-export default function ServicesPage(){
+export default function ServicesPage({ activeServiceHash }){
+  React.useEffect(()=>{
+    if (activeServiceHash && activeServiceHash.startsWith('#service-')){
+      const target = document.querySelector(activeServiceHash)
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
+  }, [activeServiceHash])
+
   return (
     <div className="min-h-screen bg-white text-charcoal font-sans">
       <main className="py-16 px-6 sm:px-12">
         <div className="max-w-6xl mx-auto">
-          <header className="mb-8 text-center">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-accent">Saotin Services</h1>
-            <p className="mt-2 text-sm text-[#1A1A1A]">High-quality food services delivered with clarity, care and professional standards.</p>
+          <header className="mb-8">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-accent"></h1>
+            <p className="text-3xl sm:text-4xl font-extrabold text-[#1A1A1A]">Authentic meals, delivered with care.</p>
           </header>
 
-          <section className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          <section id="menu" className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 scroll-mt-24">
             {services.map((s)=> (
-              <article key={s.title} className="border border-gray-100 rounded overflow-hidden shadow-sm bg-white">
+              <article id={`service-${s.title.replace(/\s+/g, '-').toLowerCase()}`} key={s.title} className="service-card border border-gray-100 rounded shadow-sm bg-white" style={{borderRadius: '0.5rem'}}>
                 <div className="w-full h-48 sm:h-56 lg:h-44 overflow-hidden">
                   <img
                     src={s.img}

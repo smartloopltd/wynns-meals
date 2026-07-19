@@ -17,42 +17,42 @@ const data = [
   {
     name: 'Chidima Nnamani',
     title: 'Nutrition & Quality Analyst',
-    address: 'Near Lt Gen Ln Yusuf Rd, Kurudu Barracks, FCT.',
-    quote: 'Consistently high quality and attention to nutrition — highly recommended.',
+    address: 'Behind Phase 1 Transformers, Jikwoyi, FCT.',
+    quote: 'Consistently high quality and attention to nutrition, highly recommended.',
     avatar: chidima
   },
   {
     name: 'Aisha Bello',
     title: 'Operations Coordinator',
-    address: '335 Lt Col Ai Ibiyeye Cl, Kurudu Barracks, FCT.',
+    address: '335 Lt Col Ai Ibiyeye Cl, God of Elijah Road Karu, FCT.',
     quote: 'Efficient operations and delicious meals every time.',
     avatar: aisha
   },
   {
-    name: 'Audu Martins',
+    name: ' Martins Audu',
     title: 'Logistics & Supply Supervisor',
     address: '13-9 Major General SO Otubu Rd, Kurudu Barracks, FCT.',
-    quote: 'Reliable service and timely deliveries — great partner.',
+    quote: 'Reliable service and timely deliveries, great partner.',
     avatar: audu
   },
   {
     name: 'Ekene Festus',
     title: 'Technical Services Manager',
-    address: '2-14 Cdre Wk Ogunbiyi Cl, Kurudu Barracks, FCT.',
+    address: '2-14 Cdre Wk Ogunbiyi Cl, Karu, FCT.',
     quote: 'Excellent technical consistency in food prep and packaging.',
     avatar: ekene
   },
   {
     name: 'Ayomide Kosoko',
     title: 'Brand Strategy Specialist',
-    address: 'M.B Bawa Close, Kurudu Barracks, FCT.',
+    address: 'M.B Bawa Close, Nyanya, FCT.',
     quote: 'Brand-worthy taste and presentation every order.',
     avatar: ayomide
   },
   {
     name: 'Wale Richard',
     title: 'Hospitality Operations Lead',
-    address: '13 Major General JTU Aguiyi-Ironsi Rd, Kurudu Barracks, FCT.',
+    address: '13 Major General JTU Aguiyi-Ironsi Rd, City Collage, FCT.',
     quote: 'Professional hospitality standards and delicious food.',
     avatar: wale
   }
@@ -87,7 +87,7 @@ export default function Testimonials(){
                 return (
                   <img
                       src={data[idx].avatar}
-                      alt={`Saotin Food Factory - Testimonial from ${data[idx].name}`}
+                      alt={`Winnys Meals - Testimonial from ${data[idx].name}`}
                       className="w-full h-full object-cover"
                       style={{ objectPosition: objPos, transform: `scale(${scale})`, transformOrigin: 'center' }}
                     />

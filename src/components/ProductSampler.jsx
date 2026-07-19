@@ -49,10 +49,10 @@ export default function ProductSampler({ onOrderClick }){
   },[])
 
   const Card = ({item}) => (
-    <div className="flex-shrink-0 w-48 snap-start">
+    <div className="flex-shrink-0 w-48 snap-start product-card">
         <div className="relative rounded-lg overflow-hidden shadow-lg bg-gray-50">
         <div className="w-48 h-48 bg-gray-100">
-          <img src={item.image} alt={`Saotin Food Factory - ${item.label}`} className="w-full h-full object-cover" loading="lazy" />
+          <img src={item.image} alt={`Winnys Meals - ${item.label}`} className="w-full h-full object-cover" loading="lazy" />
         </div>
       </div>
       <div className="mt-3 text-center text-sm font-semibold uppercase text-charcoal">{item.label}</div>

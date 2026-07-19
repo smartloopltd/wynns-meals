@@ -14,7 +14,7 @@ export default function DeliveryExperience(){
         <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
           <div className="overflow-hidden">
             <div className="w-full h-80 sm:h-[520px] relative group">
-              <img src={deliveryOne} alt="Saotin Food Factory - Fast delivery across Abuja" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <img src={deliveryOne} alt="Winnys Meals - Fast delivery across Abuja" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div className="absolute inset-0 flex items-end sm:items-center justify-center p-6">
                 <h3 className="font-serif text-white text-xl sm:text-3xl drop-shadow-lg">Fast & Reliable</h3>
               </div>
@@ -23,7 +23,7 @@ export default function DeliveryExperience(){
 
           <div className="overflow-hidden border-l md:border-l-2 border-white">
             <div className="w-full h-80 sm:h-[520px] relative group">
-              <img src={deliveryTwo} alt="Saotin Food Factory - Delivery to your doorstep in Abuja" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <img src={deliveryTwo} alt="Winnys Meals - Delivery to your doorstep in Abuja" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
               <div className="absolute inset-0 flex items-end sm:items-center justify-center p-6">
                 <h3 className="font-serif text-white text-xl sm:text-3xl drop-shadow-lg">Right to your Doorstep</h3>
               </div>

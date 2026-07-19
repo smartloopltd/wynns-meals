@@ -10,7 +10,7 @@ export default function About(){
     <section className="py-16 px-6 sm:px-12 bg-white text-charcoal">
       <div className="max-w-3xl mx-auto text-center">
         <p className="font-serif text-lg sm:text-xl leading-relaxed">
-          Looking for food delivery in Abuja? Saotin Food Factory offers 24-hour delivery, bringing flavor-packed meals to your doorstep.
+          Looking for food delivery in Abuja? Winnys Meals offers 24-hour delivery, bringing flavor-packed meals to your doorstep.
         </p>
       </div>
     </section>
